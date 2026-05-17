@@ -272,7 +272,7 @@ export default function App() {
 </p>
 
 <h2>
-  Designing high-performance SaaS interfaces focused  on clarity, scale, and conversion
+  Designing high- <br /> <br />performance  SaaS interfaces focused <br /> <br />  on clarity, scale, and conversion
 </h2>
 
         </div>
